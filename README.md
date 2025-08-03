@@ -78,7 +78,7 @@ The aim of this project is to provide meaningful insights into how demographic f
 ## 🖼️ Dashboard Preview
 
 > *(Replace path as needed)*  
-![Demographic Dashboard](images/dashboard-preview.png)
+![Demographic Dashboard](https://github.com/Nagulapallysrija-123/Dashboard/blob/main/Screenshot%202025-06-16%20113235.png)
 
 ---
 
